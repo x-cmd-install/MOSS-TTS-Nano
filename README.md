@@ -32,22 +32,22 @@ Total: **10,517** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,796 · **Forks**: 591 · **Open issues**: 87 · **Contributors**: 12
+- **Stars**: 4,813 · **Forks**: 592 · **Open issues**: 89 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7 · **Open PRs**: 9 · **Closed issues**: 64 · **Open issues**: 23 · **Commits**: 78
+- **Releases**: 0 · **Merged PRs**: 7 · **Open PRs**: 9 · **Closed issues**: 64 · **Open issues**: 25 · **Commits**: 78
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 2 | 0 | 2 | 1 |
-| last60d | 2026-10-16 | 0 | 1 | 3 | 0 | 4 | 1 |
-| 90d | 2026-09-16 | 0 | 1 | 3 | 0 | 6 | 1 |
-| last180d | 2026-06-18 | 0 | 2 | 4 | 7 | 16 | 6 |
-| 360d | 2025-12-20 | 0 | 7 | 9 | 64 | 23 | 77 |
-| last720d | 2024-12-25 | 0 | 7 | 9 | 64 | 23 | 78 |
+| 30d | 2026-11-17 | 0 | 1 | 1 | 0 | 4 | 1 |
+| last60d | 2026-10-18 | 0 | 1 | 3 | 0 | 6 | 1 |
+| 90d | 2026-09-18 | 0 | 1 | 3 | 0 | 8 | 1 |
+| last180d | 2026-06-20 | 0 | 2 | 4 | 7 | 18 | 6 |
+| 360d | 2025-12-22 | 0 | 7 | 9 | 64 | 25 | 77 |
+| last720d | 2024-12-27 | 0 | 7 | 9 | 64 | 25 | 78 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for MOSS-TTS-Nano lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:31:17Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:02:09Z._
